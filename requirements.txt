@@ -1,0 +1,5 @@
+groq>=0.13
+pandas>=2.2
+python-dotenv>=1.0
+scikit-learn>=1.5
+streamlit>=1.41
